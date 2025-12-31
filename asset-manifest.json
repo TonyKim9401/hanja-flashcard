@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hanja-flashcard/static/css/main.e6c13ad2.css",
+    "main.js": "/hanja-flashcard/static/js/main.eaa1c98f.js",
+    "static/js/453.0f3ba063.chunk.js": "/hanja-flashcard/static/js/453.0f3ba063.chunk.js",
+    "index.html": "/hanja-flashcard/index.html",
+    "main.e6c13ad2.css.map": "/hanja-flashcard/static/css/main.e6c13ad2.css.map",
+    "main.eaa1c98f.js.map": "/hanja-flashcard/static/js/main.eaa1c98f.js.map",
+    "453.0f3ba063.chunk.js.map": "/hanja-flashcard/static/js/453.0f3ba063.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.eaa1c98f.js"
+  ]
+}
